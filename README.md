@@ -2,7 +2,7 @@
 
 O ADNY Separador Clean recebe uma imagem e separa as cores da arte em canais para serigrafia. O resultado é exportado em PSD para revisão e preparo dos fotolitos.
 
-[Baixar ADNY Separador Clean para Windows 64 bits](https://github.com/adnyestampa-dot/ADNY-Separador-de-canais/releases/download/v0.2.0/Separador-de-canais-Windows-x64.zip)
+[Baixar ADNY Separador Clean para Windows 64 bits](https://github.com/adnyestampa-dot/ADNY-Separador-de-canais/releases/download/v0.3.0/Separador-de-canais-Windows-x64.zip)
 
 ## Como usar
 
