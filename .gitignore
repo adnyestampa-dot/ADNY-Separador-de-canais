@@ -1,0 +1,13 @@
+# Executável e artefatos são distribuídos em Releases.
+Separador de canais/
+build/
+dist/
+.venv/
+__pycache__/
+*.pyc
+*.psd
+*.zip
+.env
+.env.*
+Backups/
+tmp/

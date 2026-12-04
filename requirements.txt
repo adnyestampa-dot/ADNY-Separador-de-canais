@@ -1,0 +1,9 @@
+# Ambiente validado: Python 3.12, Windows x64.
+numpy==2.5.0
+Pillow==12.2.0
+scipy==1.18.0
+scikit-image==0.26.0
+psd-tools==1.17.4
+opencv-python==4.13.0.92
+pywebview==6.2.1
+pyinstaller==6.21.0

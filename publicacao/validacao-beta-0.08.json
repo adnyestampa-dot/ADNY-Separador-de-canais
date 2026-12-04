@@ -1,0 +1,133 @@
+{
+  "default_psd_identical_to_beta_007": true,
+  "default_psd_sha256": "67617abc5e9820df2a7a81fcf0292b7e556238701d3e20824cc0b64b69d4c753",
+  "all_eight_tones_match_direct_engine_masks": true,
+  "default_channels_unchanged_after_additions": true,
+  "rgb_original_preserved": true,
+  "spot_order_verified": [
+    "Camiseta preta",
+    "Marrom caramelo · LJ802",
+    "Marrom café · LJ902",
+    "Laranja dourado · AM010",
+    "Laranja avermelhado · LJ700",
+    "Azul cianado claro · AZ104",
+    "Azul profundo · AZ700",
+    "Bege claro quente · AMF404",
+    "Pele média quente · LJ703",
+    "Base branca",
+    "Vermelho",
+    "Azul médio",
+    "Amarelo",
+    "Rosa/magenta",
+    "Verde",
+    "Turquesa",
+    "Cinza",
+    "Branco brilho"
+  ],
+  "spot_solidity": 100,
+  "optional_tones": [
+    {
+      "code": "LJ802",
+      "rgb": [
+        155,
+        100,
+        45
+      ],
+      "nonzero_pixels": 44978,
+      "maximum_density": 1.0
+    },
+    {
+      "code": "LJ902",
+      "rgb": [
+        98,
+        46,
+        0
+      ],
+      "nonzero_pixels": 28729,
+      "maximum_density": 1.0
+    },
+    {
+      "code": "AM010",
+      "rgb": [
+        238,
+        139,
+        0
+      ],
+      "nonzero_pixels": 32535,
+      "maximum_density": 1.0
+    },
+    {
+      "code": "LJ700",
+      "rgb": [
+        217,
+        76,
+        0
+      ],
+      "nonzero_pixels": 30237,
+      "maximum_density": 1.0
+    },
+    {
+      "code": "AZ104",
+      "rgb": [
+        44,
+        167,
+        255
+      ],
+      "nonzero_pixels": 1988,
+      "maximum_density": 0.8762
+    },
+    {
+      "code": "AZ700",
+      "rgb": [
+        17,
+        36,
+        121
+      ],
+      "nonzero_pixels": 2466,
+      "maximum_density": 1.0
+    },
+    {
+      "code": "AMF404",
+      "rgb": [
+        255,
+        206,
+        150
+      ],
+      "nonzero_pixels": 35384,
+      "maximum_density": 0.9999
+    },
+    {
+      "code": "LJ703",
+      "rgb": [
+        222,
+        149,
+        100
+      ],
+      "nonzero_pixels": 38223,
+      "maximum_density": 1.0
+    }
+  ],
+  "qa_size": [
+    720,
+    1080
+  ],
+  "full_original_size": [
+    2731,
+    4096
+  ],
+  "interface": {
+    "eight_tones_four_groups": true,
+    "manual_generation": true,
+    "hidden_initially": true,
+    "previous_visibility_preserved": true,
+    "duplicates_blocked": true,
+    "real_drag_and_keyboard_order": true,
+    "clear_discards_stale_result": true,
+    "minimum_window_scroll": true,
+    "javascript_errors": []
+  },
+  "unit_tests": {
+    "engine": 40,
+    "interface_workflow": 11
+  }
+}

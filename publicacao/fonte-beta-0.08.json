@@ -1,0 +1,491 @@
+{
+  "application": "Separador ADNY 0.4.0",
+  "engine": "MOTOR FINAL BETA 0.08",
+  "files": [
+    {
+      "path": "Interface/app.py",
+      "sha256": "3466fe330af7431aae5945f31e1c4f002f813eff7181197ad072e8434de39b54",
+      "bytes": 25629
+    },
+    {
+      "path": "Interface/LEIA-ME.md",
+      "sha256": "31d5d529a7d149d96d7bc592ef5e2daa1829b43e82441eeb5aead9c91bb23eaa",
+      "bytes": 4353
+    },
+    {
+      "path": "Interface/separador_canais.spec",
+      "sha256": "522dbe137f71b7d6f14529542427f3ff203841105131842a7b1525fe8d3f311e",
+      "bytes": 1031
+    },
+    {
+      "path": "Interface/tests/test_individual_workflow.py",
+      "sha256": "1411f7ec4239f793830da9e54abdd97d42bbc9b3bf09238c3dc1ff54a1bac6fc",
+      "bytes": 5579
+    },
+    {
+      "path": "Interface/tests/test_workflow.py",
+      "sha256": "9ab2bca8fc6fd2b5a7e3d7a9fd52349875f7563c18301b16748f61d0636f678e",
+      "bytes": 5087
+    },
+    {
+      "path": "Interface/web/app.js",
+      "sha256": "fee2ae4135d1bdb60b8489ea6bc9862d8c00144d6ba0e262c35efbfb754b2088",
+      "bytes": 26619
+    },
+    {
+      "path": "Interface/web/carregando.js",
+      "sha256": "b22f3f6a09d07cea2ed07511b4daa6225a938fdaa0715bbdc0697d6b28d59eae",
+      "bytes": 6650
+    },
+    {
+      "path": "Interface/web/CREDITOS.md",
+      "sha256": "a540a96c8119718ca1e18577653db9831751028802d7c92623c0af6794c43372",
+      "bytes": 631
+    },
+    {
+      "path": "Interface/web/estilo.css",
+      "sha256": "64ba36b4c3b7427fa60956aa9c5faa0366136bd95d94d3f54a27f16c7b204ca0",
+      "bytes": 14227
+    },
+    {
+      "path": "Interface/web/index.html",
+      "sha256": "50bda213b55a4824338510fd285daa42e7ccf23ab6671f569d96ff54a6982d3e",
+      "bytes": 5224
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/LEIA-ME.md",
+      "sha256": "f4ff6f4dd9677c8fe05f0911cfe26da9a1ff3eac54d5976c860d8cf7e2588f21",
+      "bytes": 10679
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/Relatorio - Branco brilho equilibrado - 04-12-2026.md",
+      "sha256": "e27add2bff966badb51f2dded7042eb64475ea4cc8277eb8a6677b986acc686c",
+      "bytes": 3200
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/Relatorio - cores ROANTONE no PSD - 04-12-2026.md",
+      "sha256": "0aee52f0213990b4e99f1003ef7aa7222fa6dca81c630a713ca3c6bf3c1ead35",
+      "bytes": 2603
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/Relatorio de mudancas do motor - 4 de dezembro de 2026.md",
+      "sha256": "05db0b259717708e0c7b628051c2e655a52aad1e594fa49d41538d9c41dfc352",
+      "bytes": 4435
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/Relatório de mudanças do motor - 2 de dezembro de 2026.md",
+      "sha256": "71d2c0fa66816fa492a545f7a17317e086e531808a4f981420a15dfb7314fd8f",
+      "bytes": 16852
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/separar.py",
+      "sha256": "f283be5dfdfcfc75e7c90c437cbad005885cd54c951b6d27b9c484c3195d9bb3",
+      "bytes": 2224
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/__init__.py",
+      "sha256": "3d7ecf91b50ac2775351b21ca6a661aba92cfe20ebcc5d7b2a4fb9a6437b73d1",
+      "bytes": 53
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/tests/test_color_details.py",
+      "sha256": "87f5b26fc7883875a817db71cb02e1602e3d57a232524f9ccfa5c7a1185eb7af",
+      "bytes": 2387
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/tests/test_gray.py",
+      "sha256": "3c1267f67f1e50ad0bdfae895a856916811170647c5d211b50df0a606de7bd58",
+      "bytes": 1600
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/tests/test_highlights.py",
+      "sha256": "30e84014a4b923b93b1b6f65b9fb1edce7e9739b098ece0f5103780f8c1d8f93",
+      "bytes": 6374
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/tests/test_individual.py",
+      "sha256": "72044b34eb7fac5fcd419aba04fb14e8ce73c8d3d86ec23d0831da260e02beaf",
+      "bytes": 2900
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/tests/test_linear_rgb.py",
+      "sha256": "5e2f64c539d4bd9326a75eea4d43c31f0ec9a648c452249052847582e0fe327b",
+      "bytes": 4423
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/tests/test_spot_output_colors.py",
+      "sha256": "92a85b5b346b5eef56bdb3f58f046201ea8be8830bcfd246d2c1a75e634ecc67",
+      "bytes": 3860
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/tests/test_underbase.py",
+      "sha256": "111f1d4b6a87e872d8dc5e3f574d8126498557c98474186ad871983dd982b6d7",
+      "bytes": 4145
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/__init__.py",
+      "sha256": "c39c2850ccffb700ca85c38a6c99e055755ec8d8619cc0120d96a34f8aed5933",
+      "bytes": 40
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/analysis.py",
+      "sha256": "f4e82cc039581324f2384b49c666a1f7ac08fcb361cd7ba3f3c1759a497a1cfc",
+      "bytes": 1651
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/channel_adjust.py",
+      "sha256": "a0f2115b45b0a5395286a0778ba2943e70e47cd65e1ac003b94fc1e7c71dfa6a",
+      "bytes": 2107
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/color.py",
+      "sha256": "c5df0b6b1924539e698008f6a7076b15f9f08c380c387104bb905d02c7f1f15c",
+      "bytes": 3864
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/color_analysis.py",
+      "sha256": "aa39f0c8d9278935e4cf5ec6ebbd3d7997bda44f30bbfc306a861b20feac8d03",
+      "bytes": 7805
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/conversion.py",
+      "sha256": "b11bdedb0fee2574f69bb008c1c5a99481c71374dd658abd1a6c4a7abe6eb14b",
+      "bytes": 1260
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/editing.py",
+      "sha256": "ae875bc4bdff871decd0811f386f7c0194b6ccfa4a97679a7a8d9d8628a5ca57",
+      "bytes": 1934
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/io.py",
+      "sha256": "012f661ba98ad9d7339287285ad0f3adce17b3ea98ad99c25e7f080d88cd56c5",
+      "bytes": 1286
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/morph_processor.py",
+      "sha256": "a7afd2ad14562e69ced5f3b71fb415c7e2b3f4e113127f27da4990108ce7d097",
+      "bytes": 624
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/preview.py",
+      "sha256": "9e04ce2d286b02a369e2bccc0d87b0d62d34c60d1480282fef0692ee046accbc",
+      "bytes": 157
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/psd_spot_export.py",
+      "sha256": "679a9cf810226cef6f73a2801e73fa5415cfcdbfa5d0a76d5ed5e1e2b77c3e4c",
+      "bytes": 8069
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/separation_preview.py",
+      "sha256": "43572657742987e2b77c3cfac1534d05c9a4ab4602aa2548284086dba46515f7",
+      "bytes": 3088
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/textile.py",
+      "sha256": "97ea4f913b0254fbf1edcca8dba04be51c19518a9ef8e039c5169db710e89f62",
+      "bytes": 9713
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/image/__init__.py",
+      "sha256": "35f2c980e62661a0c7c0e63a607db658da397ec55dfa7df36a3408c0643f74bc",
+      "bytes": 35
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/infra/__init__.py",
+      "sha256": "292d298f68e4ae035e5fafbd0d17464d1a95f8433cffd292b0946ff00cbcc705",
+      "bytes": 33
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/prepress/digital_proof.py",
+      "sha256": "a5d69f5865674f51f8474334a82ad249c9a9668e111f8b9f5c21acadc4b7e8a1",
+      "bytes": 5182
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/prepress/models.py",
+      "sha256": "484a05efe0c38f6daef810deb97b38943a31a52841ec09cd3f150482b1eab9ab",
+      "bytes": 6829
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/prepress/operations.py",
+      "sha256": "1458f151da06a047f7248f63d6c20ec42711255abf395a8e9c0c878621e6f089",
+      "bytes": 16268
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/prepress/pdf_export.py",
+      "sha256": "a0956f6374a5ff60c427f5e2e356f236a5892ac0d4ce3d18fc3854dd993bd152",
+      "bytes": 5324
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/prepress/pipeline.py",
+      "sha256": "021f71a6a699d46c0393a750e8edc31e8b8d96dc804b462860bb8ea0638a7546",
+      "bytes": 7478
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/prepress/__init__.py",
+      "sha256": "c927864c8c51cedc3dd373a969fae6fe782aa9da343771f7f4b7bf261c952579",
+      "bytes": 1298
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/__init__.py",
+      "sha256": "177e4a82f64318b2b0b4219b9e91ff5689b62a1d2c780814488d708adb674d87",
+      "bytes": 37
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/commands/headless.py",
+      "sha256": "b67d695fb1e9be1cd289ce4113873a28561d4db67b363b278b5cae1918f70d44",
+      "bytes": 4135
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/commands/registry.py",
+      "sha256": "927b0f141c9ee61f2638ed0391e335559279a08d944815f6edf369f723f3acd6",
+      "bytes": 3236
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/commands/__init__.py",
+      "sha256": "0135fe8a5e8650136ce6555622ae367dfe3efbfa953bfd6221a888c008ce1e78",
+      "bytes": 324
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/events/event_bus.py",
+      "sha256": "f0b3c651a2199228709f27563b401e93c9b666b8bbe3f9d2a6ab2ef5aca3ab7d",
+      "bytes": 830
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/events/__init__.py",
+      "sha256": "5367bccbeaae3956aed9686d05c92cbd87a94079c802de27acd4ff735853ca8e",
+      "bytes": 111
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/jobs/job_manager.py",
+      "sha256": "14a4d5dc83227bc1a9458e4c487e5f5485d8dc0fae6f90c15231b593f9ee3a8b",
+      "bytes": 4028
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/jobs/__init__.py",
+      "sha256": "e37f9792e62035164403ad283a9d471f647c54c8a7e369df369be2ea09f7a786",
+      "bytes": 147
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/app_settings.py",
+      "sha256": "d27972e5278bdc57cd8131512aec1109a615ff6276f5fe977c9424d2aa0c0b49",
+      "bytes": 350
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/channel_info.py",
+      "sha256": "2110293d8c6939bfe407bdcfde1b3730e492ac8ef415d7d068d5e67a78ef97ed",
+      "bytes": 4876
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/image_document.py",
+      "sha256": "2bc00765c917f422cff89ddb437fe6e0243a3e8915c0b1e05cd3f00e2daaae18",
+      "bytes": 2577
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/job_info.py",
+      "sha256": "daad44ef0f875d11bf2ca3c2a6a39d3df8badf2b8bcca60ba29c845b325e9320",
+      "bytes": 628
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/preview_display.py",
+      "sha256": "5599cff942a0796d53aabaddae9a93635053e0c57b2e5c61573adfe351d43990",
+      "bytes": 476
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/project_state.py",
+      "sha256": "45bfcb70358bb923ea777d88d9d20bba797f4737832bf68f8f215acdccb44f6b",
+      "bytes": 2306
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/skill_context.py",
+      "sha256": "d717c2dce168ec5e05346fcd6e4834f3fb20c18ccc521c184179aca485c7b54c",
+      "bytes": 432
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/skill_metadata.py",
+      "sha256": "e0234022cdfac84820d0d1520b2d2aa9980792108c6e18bc5f590d943a223a12",
+      "bytes": 1184
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/skill_result.py",
+      "sha256": "5b91adcdc84812a2316b06a625a3c2f30e5a90f2de3a36e4428c8fd6fd97a511",
+      "bytes": 370
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/models/__init__.py",
+      "sha256": "0d669bf693d965520195ea5a1a7469772eb68ead7fc427606891fd57d59d960e",
+      "bytes": 773
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/services/audit_service.py",
+      "sha256": "e2758d92d4f7b31db8f38d8536244d9a0bb3867511a2efaaaf75181ed0a80dc0",
+      "bytes": 1224
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/services/channel_ops.py",
+      "sha256": "16049c343d019de35f74e2c67ceb48d4bb405685ad3dd6263ccd6be3fd55e426",
+      "bytes": 3718
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/services/export_service.py",
+      "sha256": "e8bb9fc51ebfe650fbcbec5d4da71a79d820dfad85a2859babfb16464d5661d5",
+      "bytes": 11827
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/services/ink_library_service.py",
+      "sha256": "d3a410e31b455e2f6e4f078b8fcbcdf5422411a224d32507fa64d96b46cd2d05",
+      "bytes": 3360
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/services/__init__.py",
+      "sha256": "e5fe197f1fe1abe0b05f172413d8efc500bc42ca8dc4167c39128c955c3c76ee",
+      "bytes": 96
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/settings/settings_service.py",
+      "sha256": "3fe0d958c4f80f9ecdc5ab0b6320d2747c5a20434055f076b1bd71dc06cc59b8",
+      "bytes": 1143
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/undo/undo_stack.py",
+      "sha256": "9448277d5f27958247bb79a249c0a5addd195227da42667e2cfe62c67bf23621",
+      "bytes": 5600
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/core/undo/__init__.py",
+      "sha256": "134edc0a93ec25ae049b57401c428c2ebcc9e1d74cfa890b30dcf654425a13c4",
+      "bytes": 458
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/infra/files/bundle.py",
+      "sha256": "a607dcf3308eedab9f1fcdff9ed5fee35fa6aa3615ef054d6d29b5e881e2d343",
+      "bytes": 979
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/infra/files/paths.py",
+      "sha256": "e20726f83f1ecdcc174fc0c4d717b069e063bd9fcbc280d29d31d1318baf8f08",
+      "bytes": 398
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/infra/logging/log_reader.py",
+      "sha256": "a1ea13b016a8106d1dd6239ff66e7300221fbe89073ffbb4c2772da3bbdae247",
+      "bytes": 1589
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/infra/logging/setup.py",
+      "sha256": "55d7749a043615300cfe064d7f313936ddc587db8ebae73e0199176ad7445c8b",
+      "bytes": 1461
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/infra/logging/__init__.py",
+      "sha256": "2e88f4df88edf4043bbd77481666a9be36599c0116c4ec30166d0dfb327668fa",
+      "bytes": 115
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/infra/sqlite/database.py",
+      "sha256": "c2ef0dae44a8156c77083a5e073af7e50af4e244c9af0f31225fa2c118ff7d35",
+      "bytes": 5888
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/infra/sqlite/__init__.py",
+      "sha256": "feae622e8173e5e7c9124b16e20bb855aeef37625623084654046e1d414d561b",
+      "bytes": 107
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/adapters.py",
+      "sha256": "9134211a857dddc5264a4f28b784bcf2bf0ea2fa634418f9dc5e3adbbb0e7b90",
+      "bytes": 7173
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/engine.py",
+      "sha256": "a0b94cb9fa3c44edf5478fb910b6b0abf155891b174b881584ed85df68fa35bc",
+      "bytes": 60581
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/highlights.py",
+      "sha256": "c0aace0dce599ab02b0766551301d1a0e45173b5bb72afed538c0e03daddb821",
+      "bytes": 6119
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/individual.py",
+      "sha256": "d736d81a3e12b40c92036b013c3214fa151316eecf3697944cb5daa3af1e40cc",
+      "bytes": 4623
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/ink_library.py",
+      "sha256": "a4410feeeda87818a2ae8b68c738f815495902f68cf23c36a96805b3b7f273d5",
+      "bytes": 14622
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/loader.py",
+      "sha256": "c7e11426939b888e0dc9e5c623e2274a2899a186028f6022ea78055365c30a7e",
+      "bytes": 621
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/models.py",
+      "sha256": "3165ddbb83b602283fbcf97100a1620616ea42398cf67fe9dc6a24f4b1b802fc",
+      "bytes": 45271
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/tune.py",
+      "sha256": "61a58495b5e7b4f9958320a71b76b7e8051979cc11148f27e0bd9830b7210ae1",
+      "bytes": 3166
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/tune_profile.json",
+      "sha256": "8ec2cd5bbccff5685d552306b27fa1d6cb686b1111643bac2441ed9c81f67b09",
+      "bytes": 855
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/skills/fav8_plus/__init__.py",
+      "sha256": "fa07a6bdd8bc7b9ec84b6e574baa077bb35fea86053ae41ff53cef01243be54c",
+      "bytes": 1656
+    },
+    {
+      "path": "MOTOR FINAL BETA 0.01/packages/vendor/psd_tools/compression/_rle.cp312-win_amd64.pyd",
+      "sha256": "4b3ed757e2a47c5a71f6caf0658482bba8821848aa9c342975d00ea5de4b394b",
+      "bytes": 130048
+    },
+    {
+      "path": "experiments/moto_repos_2026-12-04/catalogo.py",
+      "sha256": "2389a8bf55c55eb4c39d44bad770b91940eac71a7fbe5dccc5e09b0b5535cbbf",
+      "bytes": 15642
+    },
+    {
+      "path": "experiments/moto_repos_2026-12-04/gerar_features_repos.mjs",
+      "sha256": "8aff5ae99c8e0299632487f4d73efd56a45c6eb5f5cb3a31989748771a383e93",
+      "bytes": 3811
+    },
+    {
+      "path": "experiments/moto_repos_2026-12-04/preparar_base.py",
+      "sha256": "c621ce73ef917cb195b2d86c7496d808d1219eb80ba8845f51cb57c479f1e7f9",
+      "bytes": 3170
+    },
+    {
+      "path": "experiments/moto_repos_2026-12-04/projecoes.py",
+      "sha256": "066a0366f7dadd016ddaafa7e338d3ddcfd9dc7d09bf66c00968c801aac6c536",
+      "bytes": 21023
+    },
+    {
+      "path": "experiments/moto_repos_2026-12-04/registrar_avaliacao.py",
+      "sha256": "b7e282a60d6de18e6fb93faf727e0dac42cedb4ad91d92dcf891d66fcc425527",
+      "bytes": 11259
+    },
+    {
+      "path": "experiments/moto_repos_2026-12-04/vendor/separation-table-engine.mjs",
+      "sha256": "58ced445fb3307f698cc75108b40ef045c4732c8ff09964c665acbe277fb7d91",
+      "bytes": 141987
+    },
+    {
+      "path": "experiments/moto_repos_2026-12-04/vendor/separation-table-LICENSE.txt",
+      "sha256": "dbe65dd700eb08da12f6759fada3ea136d04e556c97ea092a1b472a1b30c00b6",
+      "bytes": 1080
+    },
+    {
+      "path": "experiments/moto_repos_2026-12-04/vendor/spectral-js-LICENSE.txt",
+      "sha256": "dba83a2bc7d87ed399985d938438d1fbe93283075d007416975f8274fd088dec",
+      "bytes": 1074
+    }
+  ]
+}
